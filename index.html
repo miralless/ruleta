@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Rule</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <h1>🎡 Ruleta de la Fiesta 🎡</h1>
+
+  <div class="ruleta-contenedor">
+    <div class="pointer" aria-hidden="true"></div>
+    <div class="ruleta" id="ruleta" aria-hidden="true"></div>
+  </div>
+
+  <button id="btn-girar">Girar</button>
+
+  <br><br>
+
+  <!-- Leyenda de colores (cada uno es un div) -->
+  <div class="leyenda" aria-hidden="false">
+    <div class="item"><div class="color-box rojo" aria-hidden="true"></div><div class="label">Invitas a chupito</div></div>
+    <div class="item"><div class="color-box verde" aria-hidden="true"></div><div class="label">Invito a chupito</div></div>
+    <div class="item"><div class="color-box azul" aria-hidden="true"></div><div class="label">Invitas a cubata</div></div>
+    <div class="item"><div class="color-box amarillo" aria-hidden="true"></div><div class="label">Invito a cubata</div></div>
+    <div class="item"><div class="color-box rosa" aria-hidden="true"></div><div class="label">Beso en la mejilla</div></div>
+    <div class="item"><div class="color-box cian" aria-hidden="true"></div><div class="label">Pico</div></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
